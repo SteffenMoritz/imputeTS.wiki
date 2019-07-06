@@ -1,6 +1,8 @@
-# Welcome to the imputeTS GitHub
+# Intro
 
-**imputeTS is Open Source Software and we are happy about everyone who wants to contribute! **
+**imputeTS is Open Source Software and we are happy about everyone who wants to contribute! ** 
+***
+
 (look at "How to contribute")
 
 ***
