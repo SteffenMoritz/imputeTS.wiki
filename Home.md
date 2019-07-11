@@ -1,7 +1,6 @@
 Welcome to the imputeTS wiki!
 
 **imputeTS** is Open Source Software and we are happy about everyone who wants to contribute!
-(look at "How to contribute")
 
 ***
 Our vision is to develop a software, which makes it easy to use advanced algorithms to replace missing values in time series.
