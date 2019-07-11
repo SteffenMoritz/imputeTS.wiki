@@ -51,12 +51,15 @@ You can add whatever you think makes sense under suggestions to this list!
 Rather soon:
 
 - Better plots using ggplot2
+Moving the existing plots to ggplot2 would be nice. These just look better. But I am not sure what this would look like yet. Probably renaming them would then also make sense (since I anyway wanted to get away from the . syntax - plotNA.xxx). Could be plotNA_distribution, gg_distribution, ggNA_distribution, gg_nadistribution, plotna_distribution. Opinions and suggestions welcome... :-)
  
 - Better and more unit tests 
+Might be interesting to add more variety to input data that is tested. I just realized, at the moment it is mostly positive values.
  
 - Additional vignettes
-  - I am thinking about Quick Start guide or "Getting started".
-  - Then it might make sense to have something more imputation related - a vignette where it is explained how to choose a algorithm or which algorithm is a good choice for which problem - maybe also some real examples-
+  - First I am thinking about Quick Start guide or "Getting started".
+  - Then it might make sense to have something more imputation related - a vignette where it is explained how to choose a algorithm or which algorithm is a good choice for which problem - maybe also some real examples
+  - Also some information on how different ts types (zoo, tsibble,... interact might be interesting) or to show how imputeTS can be used in data preparation workflows
  
 - Adding harmonic and geometric mean as option for na_mean (done)
 
@@ -66,7 +69,10 @@ Probably makes sense, to have at least an example where the pipe %>% operator is
 
 Rather later:
 
-- Additional algorithms
+- Additional algorithms (RNN, Pattern,..)
+- multiple imputation additions
+- confidence intervals
+- automatic algorithm selection
 
 Suggestions:
 
