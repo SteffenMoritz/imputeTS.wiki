@@ -46,5 +46,28 @@ About code quality:
 * And finally the package of course still needs to pass devtools::check()
 
 ## Future Development Plans 
+You can add whatever you think makes sense under suggestions to this list!
 
--- 
+Rather soon:
+
+- Better plots using ggplot2
+ 
+- Better and more unit tests 
+ 
+- Additional vignettes
+-- I am thinking about Quick Start guide or "Getting started".
+-- Then it might make sense to have something more imputation related - a vignette where it is explained how to choose a algorithm or which algorithm is a good choice for which problem - maybe also some real examples-
+ 
+- Adding harmonic and geometric mean as option for na_mean (done)
+
+- Readme update
+Probably makes sense, to have at least an example where the pipe %>% operator is used also in the readme.
+
+
+Rather later:
+
+- Additional algorithms
+
+Suggestions:
+
+- 
