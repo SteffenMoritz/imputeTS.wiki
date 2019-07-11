@@ -55,8 +55,8 @@ Rather soon:
 - Better and more unit tests 
  
 - Additional vignettes
--- I am thinking about Quick Start guide or "Getting started".
--- Then it might make sense to have something more imputation related - a vignette where it is explained how to choose a algorithm or which algorithm is a good choice for which problem - maybe also some real examples-
+ - I am thinking about Quick Start guide or "Getting started".
+ - Then it might make sense to have something more imputation related - a vignette where it is explained how to choose a algorithm or which algorithm is a good choice for which problem - maybe also some real examples-
  
 - Adding harmonic and geometric mean as option for na_mean (done)
 
