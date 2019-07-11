@@ -1,9 +1,6 @@
 Welcome to the imputeTS wiki!
 
-
-### About
-
-**imputeTS is Open Source Software and we are happy about everyone who wants to contribute!** 
+**imputeTS** is Open Source Software and we are happy about everyone who wants to contribute!
 (look at "How to contribute")
 
 ***
