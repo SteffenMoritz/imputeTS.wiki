@@ -32,5 +32,19 @@ About 3:
 
 * In general suggestions about new features / changes, ... are very welcome. If you directly can implement them it's even better. 
 
+About code quality:
+* Try to take the existing code as an example. 
+
+* Try to use https://style.tidyverse.org/ as an orientation
+
+* I additionally use the R package styler to style my files after I programmed something
+
+* I additionally use the R package lintr to check the current file (but just as an orientation, no 100% conformity needed here)
+
+* If you perform changes or additions, adding some testthat cases makes usually sense
+
+* And finally the package of course still needs to pass devtools::check()
 
 ## Future Development Plans 
+
+-- 
